@@ -6,7 +6,7 @@
 
 ## Overview
 
-During security testing of a social-media-utility GraphQL API, I identified an authorization flaw within an AI/MCP-powered analytics assistant mutation that exposed restricted analytics data and internal connector schemas to low-privileged users.
+During security testing of a social-media-utility GraphQL API, I identified an authorization flaw within an AI-powered assistant that exposed restricted analytics data and internal connector schemas to low-privileged users.
 
 A free-tier account was able to invoke the `analyticsChat` GraphQL mutation and retrieve:
 
