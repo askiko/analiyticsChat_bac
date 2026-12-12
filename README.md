@@ -1,4 +1,4 @@
-# Unauthorized Access to Pro Analytics and Internal MCP Connector Schemas via GraphQL `analyticsChat` Mutation
+# AI Platform Security: Privilege Escalation and Internal MCP Connector Schema Disclosure
 
 > Broken Access Control and Internal Schema Disclosure in an AI/MCP-Orchestrated GraphQL Workflow
 
